@@ -27,8 +27,8 @@ squill
 twin isles
 climbing cove
 salty shell
-saltbreaj manor
-mankr
+saltbreak
+manor
 undersea
 saltservant
 zyke
@@ -105,3 +105,33 @@ morg
 mucklip
 ooglig
 scutter
+submarine
+kelp forest
+lifeblood
+lava lure
+daughter of the depths
+scourers flag
+scourer's flag
+pirate hideout
+prisoner key
+intricate key
+mansion
+fishing rod
+bedchamber key
+pirate place
+peep
+gamora
+captain
+boat bug
+sea swimmer
+garp
+reeler's rite
+linecaster
+storm island
+blue blood
+deep pearl
+dread claw
+plasma
+pearl
+under sea
+submersible
