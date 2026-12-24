@@ -4,8 +4,11 @@
 a.c.t 3
 a.c.t. 3
 a3
+abersham
+absersham the insatiable
 abyss
 abysse
+act 2 or 3
 act 3
 act iii
 act third
@@ -18,7 +21,9 @@ alchemist
 alchemists assistant
 alchemist’s assistant
 alchemy
+amarda
 an ending
+angler
 anklet
 anklets
 ant area
@@ -29,6 +34,7 @@ arcane eggs
 architect
 architects
 architect’s
+armada
 ascendant grip
 ascendants grip
 ascendant’s grip
@@ -55,6 +61,8 @@ beastfly’s
 beastiary
 beastling
 beastlings
+bed chamber key
+bedchamber key
 bell beast
 bell beasts
 bell beast’s
@@ -75,6 +83,7 @@ bellhome
 bellvein
 bellveins
 bellway
+bellways
 benjin
 berry picking
 bestiary
@@ -86,6 +95,12 @@ biowater
 black thread
 blasted step
 blasted steps
+blue blood
+blue bloods
+blueblood
+bluebloods
+boat bug
+boatbug
 bola
 bone bottom
 bone bottoms
@@ -96,7 +111,13 @@ bonebottom
 bonegrave
 boomerang
 boomerangs
+borne
+bosun
+brack
+breacher
 brew
+bright shells
+bright vein
 brightvein
 brood mother
 brood mothers
@@ -108,8 +129,13 @@ broodmothers
 broodmother’s
 brushfilt
 brushflit
+bugs adrift
 bugs of pharloom
 burning bug
+cannon
+cannoneer
+cannons
+captain
 caranid
 caravan
 cardinius
@@ -127,19 +153,25 @@ chapter 3
 chapter three
 charge attack
 charged attack
+chask
 chef
 choir clapper
 choir cloak
 choral
 choristor
 chorus
+chuttle
 circlet
 citadel
 ckk
+clam
+clambeast
+clambite
 claw
 clawline
 clawmaiden
 clawmaidens
+climbing cove
 cling grip
 cloaks of the choir
 cog
@@ -157,11 +189,13 @@ conchfly
 conchflys
 conchfly’s
 conductor
+cone hermit
 coral
 corals
 courier
 courier's
 couriers
+cove
 cradle
 craft metal
 craft metals
@@ -177,6 +211,7 @@ crawfather
 crawfathers
 crawfather’s
 craws
+creeping tokk
 creige
 crest
 crests
@@ -188,7 +223,9 @@ crow
 crown fragment
 crull
 crust king
+crust urchin
 crustnut
+cuegong
 cursed
 curve sickle
 curveclaw
@@ -201,11 +238,15 @@ dash
 dashes
 dashing
 dashless
+daughter of the depths
+dauntilus
 dead bug purse
 dead bugs purse
 deep docks
+deep pearl
 deliveries
 delivery
+depths
 dice
 diving bell
 dj
@@ -217,6 +258,9 @@ doublejump
 drapefly
 drapelord
 drapemite
+dread claw
+dreadclaw
+dream boss
 dreg
 dregwheel
 drifter
@@ -224,6 +268,7 @@ drifters
 drifter’s
 driftlin
 drill
+drowned depths
 druid
 druids eye
 druids eyes
@@ -232,16 +277,19 @@ druid’s eyes
 ducts
 ductsucker
 ecstasy of the end
+egg gathering
 egg of flealia
 elegy of the deep
 encrusted heart
 endings
+engel
 enter the dream
 envoy
 eva
 everbloom
 every ending
 evo
+evolved
 far fields
 farfields
 farsight
@@ -260,19 +308,30 @@ fighting judge
 filament
 final audiance
 final audience
+final dive
 final judge
 fine pins
+fireflies
 first shrine
 first sinners
 first sinner’s
+fish
+fishing
+fishing rod
 five bells
 flea
 fleas
 fleatopia
 flea’s
+fleur
 flexible spines
 flexile spines
 flick
+flinn
+flinnlin
+flinnskipper
+flinnskippers
+flint beetle
 flintbeetle
 flintbeetles
 flintflame
@@ -280,33 +339,51 @@ flintgem
 flintslate
 flintstone
 float
+floonid
 flower quest
 fluttermite
 forebrother
 forebrothers
 forge daughter
+forgotten sea
+fort
 fotf
 fractured mask
 frey
+frog
 furm
+gammel
+gamora
+gamorga
 garamond
 garb of the pilgrims
 garmond
+garp
+gem chuttle
 get capttured
 getting captured
 gilly
 glide
+glidsplindle
 gms
+golsac
 got captured
 gourmand
 grand gate
+grand sea gel
 grandma silk
 grandmother silk
 granny silk
 grapple
+gree
+gree & gammel
 green dude
 green guy
+greenleaf
+greensquib
+grendis
 grey moor
+greyleaf
 greymoor
 greymoore
 greymore
@@ -316,19 +393,27 @@ grishkin
 groal
 groals
 groal’s
+groll
+groll eggs
 grom
 gromling
 gromlings
 gron
 gtop
+gurly
 gurr
 halfway home
 hardbone elder
 hardbone hopper
 harpoon
+harpoon hermit
+hatch rock
+hatchery rock
+hatching rock
 heart of might
 heart of the wild
 heart of the woods
+heavy groll
 herald
 heretic
 hermit
@@ -343,8 +428,11 @@ high hall
 high halls
 hivesteel
 hoker
+hook hermit
 hooker
+hookswain
 horn fragment
+how many masks
 https://mapgenie.io/hollow-knight-silksong/maps/pharloom
 hunter
 hunters
@@ -356,7 +444,12 @@ in the dream
 indolent
 infestation
 injector band
+intricate key
 isamor
+island map
+islands
+isles
+jellyfish
 journal
 jubilana
 juror
@@ -369,33 +462,51 @@ karmelitas
 karmelita’s
 karmileta
 karmlita
+kelp forest
 khann
 khanns
 khann’s
 kidnapped
 kilik
 kratt
+kuttler
 lace
 laces
 lace’s
 lacquer
+lady's veil
+ladys veil
+laola
+laoma
+laomu
+laomuu
 last dive
 last judge
 last judges
 last judge’s
 lava
+lava lure
 lavalarga
 lavalug
+lavaslig
+life blood
 lifeblood
+lifeblood
+lifechud
 lifesaving bridge
 lifeseed
+lightning bulb
+line caster
+linecaster
 lj
 ll
 llace
+loadstone
 loam
 locket
 lockets
 loddie
+lodestone
 longclaw
 longpin
 lost merchant
@@ -403,6 +514,8 @@ lugoli
 lugolis
 lugoli’s
 lumble
+lure
+lydra
 maestro
 maggot
 maggots
@@ -413,15 +526,21 @@ magnetite brooch
 maiden soul
 maiden's soul
 maidens soul
+mandara
+manor
+mansion
 map lady
+marauder
 marrow
 marrowmaw
+marrowmunda
 mask maker
 mask shard
 mask shards
 maskshard
 materium
 mawling
+meego
 melodie
 melodies
 melody
@@ -432,6 +551,7 @@ mementos
 memoria
 memorium
 memory crystal
+mercy for the scoured
 mergwin
 minister
 missing brother
@@ -439,6 +559,8 @@ mist
 mistress of the needle
 mite
 mitemother
+mneminite
+mnemonodite
 momento
 momentos
 mommy silk
@@ -446,6 +568,7 @@ moorwing
 moorwings
 moorwing’s
 mooshka
+morg
 mort
 mortician
 moss grotto
@@ -459,10 +582,12 @@ mossgrub
 mossgrubs
 mosshome
 mossmir
+mosspuggle
 mother silk
 mothersilk
 mr.mushroom
 muck
+mucklip
 muckmaggots
 muckroach
 muckroaches
@@ -470,6 +595,7 @@ muckwater
 multi binder
 multibind
 multibinder
+murlit
 mushroom
 nail art
 nail level
@@ -477,16 +603,24 @@ nail upgrade
 nail upgrades
 needle art
 needle level
+needle sharpened
 needle sharpness
 needle strike
 needle upgrade
 needle upgrades
 needle upgrading
 needolin
+net
 nuu
 nyleth
 nyleths
 nyleth’s
+oil
+okara kara
+okara-kara
+old hearth
+old hearths
+ooglig
 organ
 organs
 pail oil
@@ -507,14 +641,20 @@ parry
 parrying
 passing of the age
 pavo
+pearl
+pearl cluster
 pebb
+peep
+pendralin
 penitent
 petrified
 phantom
 phantoms
 phantom’s
 pharlid
+pharloom bay
 pharloom crown
+pharlooms bay
 pharlooms crown
 pharloom’s crown
 phial
@@ -527,21 +667,37 @@ pilgrim’s rest
 pill
 pimpillo
 pin badge
+pinch claw
+pinchclaw
 pinmaster
 pinmasters oil
 pinmaster’s oil
 pinstress
+pirate hideout
+pirate place
+pirates island
 pitrefid ducks
+plasma
+plasmalax
+plasmamor
+plasmella
 plasmid
 plasmidas
+plasmidia
 plasmified
+plasmified
+plasmified kuttler
 plasmium
 plinney
+pod hermit
 polip
 pollen heart
 pollip
+polyp
+pondpollo
 poshanka
 prince
+prisoner key
 pristine core
 psalm cylinder
 psalm cylinders
@@ -552,19 +708,37 @@ queen's eggs
 queens egg
 quick sling
 quill
+raft
+raggle
 ragpelt
 rasher
+realbug
+realbugs
 reaper
 reapers
 reaper’s
+red grendis
 red memory
 reed
 reeds
+reef
+reel bug
+reel bugs
+reelbug
+reelbugs
+reeler
+reeler's
+reeler's rite
+reelers
 relic
+relics
+researcher's key
+researchers key
 reserve bind
 return to pharloom
 rhinoground
 rhinogrund
+rigfly
 rite of rebirth
 roach
 roaches
@@ -578,12 +752,46 @@ rune rage
 runerage
 runt
 runtfeast
+salornia
+salt
+salt bag
+salt bomb
+salt pillo
+salt pillow
+salt pouch
+salt satchel
+salt spore
+salt urchin
+saltbreak
+saltpillo
+saltservant
+saltspore
+saltwater
+salty shell
 sands
 sawblade
 sawtooth
+scourer
+scourer bosun
+scourer breacher
+scourer hookswain
+scourer pinchclaw
+scourer rigfly
+scourer's flag
+scourers flag
+scourers fort
+scradlug
 scrounge
+scutter
 scuttlebrace
+sea criggle
+sea gel
+sea of sorrow (wish)
+sea of sorrow wish
+sea swimmer
+seafarer
 seamstress
+seaswimmer
 second act
 second sentinels
 second sentinel’s
@@ -592,6 +800,7 @@ seeker's soul
 seekers soul
 sentinel
 servitor
+servitor lis
 seth
 seths
 seth’s
@@ -605,11 +814,16 @@ shaman’s
 shard bundle
 shard bundles
 shard pendant
+shardfin
 shardillard
 sharp dart
+sharp shoal
 sharpdart
 sharpen needle
 sharpened needle
+sharpshoal
+sharpshooter reef
+shell hermit
 shell satchel
 shell wood
 shellwood
@@ -617,6 +831,7 @@ sherma
 shermas
 sherma’s
 shining needle
+ship sequence
 shrine guardian
 signis
 silent halls
@@ -667,9 +882,11 @@ sister splinter’s
 skarr
 skarrgard
 skarrlid
+skarrs
 skarrsinger
 skarrwing
 skarsinger
+skirkin
 skull brute
 skull scuttler
 skull tyrants
@@ -678,7 +895,9 @@ skull wing
 skullwing
 skynx
 slab
+slig
 slubberlug
+smelg
 smelt shovellor
 smokerock
 snare ending
@@ -689,16 +908,21 @@ soar
 songclave
 songclaves
 songclave’s
+sorsha
 soul and silk
 soul snare
+sour murlit
 spear
 spell seeker
 spells
 spider string
 spider strings
+spindlefin
 spine core
 spine cores
+spit squittle
 splinter
+splinterswim
 spool extender
 spool frag
 spool fragment
@@ -708,9 +932,17 @@ spool upgrade
 sprint
 sprinting
 sprintmaster
+squarb
 squatcraw
+squib
+squib jig
+squib jigs
+squibble
+squill
 squirrm
 squit
+squittle
+stalking tokk
 statuete
 statuette
 steal soul
@@ -724,9 +956,13 @@ steelsoul
 stilkin
 sting shard
 sting shards
+storm island
 straight pin
 straight pins
+strength of the sea
 styx
+submarine
+submersible
 sula
 summoned savior
 summoned saviour
@@ -745,6 +981,7 @@ tastes of pharloom
 taunt
 taunting
 terminus
+textrant
 the curse
 the dark below
 the dock
@@ -753,6 +990,7 @@ the forum
 the lost merchent
 the old hearts
 the outcast
+the pillars
 the stage
 thief mark
 thiefs mark
@@ -766,12 +1004,14 @@ thread storm
 threadspun town
 threadstorm
 three acts
+three hearths
 three hearts
 threefold
 throwing ring
 throwing rings
 tipp
 tlj
+tokk
 tool pouch
 tool pouches
 trail end
@@ -779,6 +1019,7 @@ trail's end
 trails end
 trail’s end
 tramite
+trextant
 trobbio
 trobbios
 trobbio’s
@@ -786,11 +1027,15 @@ trobio
 trobioo
 true ending
 ttrobbio
+twin isles
 twisted bud
 twisted child
 tyrant
 tyrent
+under sea
 under works
+undersea
+underseas
 underwork
 underworks
 unraveled
@@ -819,11 +1064,14 @@ vog
 void
 voided
 voidmass
+volatile beetle
 volt
+voltnest
 voltvessel
 voltvessels
 voltvyrm
 voltwyrm
+voyager
 wailing mother
 wall climb
 wall cling
@@ -836,8 +1084,11 @@ wanderer
 wanderers
 wanderer’s
 wandering merchant
+warden fly
+wardenfly
 warding bell
 watcher at the edge
+watertokk
 weapon level
 weapon upgrade
 weapon upgrades
@@ -851,9 +1102,13 @@ weighted belt
 white key
 white ward
 whiteward
+whitewing
 widow
 widows
 widow’s
+winged hermit
+winged lifeseed
+winged pilgrims
 wingsmould
 wisp
 wispfire lantern
@@ -874,261 +1129,18 @@ x2 jump
 yarnaby
 zango
 zaza
-zylotol
-act 2 or 3
-polyp
-flint beetle
-volatile beetle
-oil
-bellways
-frog
-bright vein
-old hearth
-old hearths
-three hearths
-winged pilgrims
-relics
-wardenfly
-warden fly
-fireflies
-how many masks
-final dive
-voltnest
-dream boss
-skarrs
-evolved
-needle sharpened
-pharlooms bay
-lifechud
-seafarer
-groll
-heavy groll
-hook hermit
-scourer hookswain
-winged hermit
-harpoon hermit
-scourer rigfly
-scourer pinchclaw
-scourer bosun
-saltspore
-kuttler
-squib
-squib jig
-squib jigs
-groll eggs
-egg gathering
-strength of the sea
-pharloom bay
-boatbug
-islands
-island map
-saltpillo
-squill
-twin isles
-climbing cove
-salty shell
-saltbreak
-manor
-undersea
-saltservant
 zyke
 zykes
-sharpshooter reef
-brack
-clambeast
-blueblood
-gamorga
-gurly
-sour murlit
-gree & gammel
-gree
-gammel
-bugs adrift
-scourers fort
-lightning bulb
-stalking tokk
-creeping tokk
-tokk
-plasmified kuttler
-winged lifeseed
-researchers key
-researcher's key
-plasmalax
-seaswimmer
-salt satchel
-abersham
-scourer breacher
-cone hermit
-pod hermit
-spindlefin
-cuegong
-absersham the insatiable
-mercy for the scoured
-meego
-drowned depths
-greensquib
-laola
-laomuu
-dreadclaw
-lodestone
-pearl cluster
-flinnlin
-squibble
-sorsha
-salt urchin
-sea criggle
-red grendis
-lydra
-sea gel
-lady's veil
-ladys veil
-grand sea gel
-laoma
-bright shells
-plasmidia
-mneminite
-okara-kara
-okara kara
-servitor lis
-chask
-pendralin
-mosspuggle
-dauntilus
-greyleaf
-squarb
-raggle
-pondpollo
-mandara
-hatchery rock
-splinterswim
-morg
-mucklip
-ooglig
-scutter
-submarine
-kelp forest
-lifeblood
-lava lure
-daughter of the depths
-scourers flag
-scourer's flag
-pirate hideout
-prisoner key
-intricate key
-mansion
-fishing rod
-bedchamber key
-pirate place
-peep
-gamora
-captain
-boat bug
-sea swimmer
-garp
-reeler's rite
-linecaster
-storm island
-blue blood
-deep pearl
-dread claw
-plasma
-pearl
-under sea
-submersible
-bed chamber key
-marauder
-voyager
-angler
-armada
-ship sequence
-shell hermit
-gem chuttle
-lavaslig
-glidsplindle
-engel
-crust urchin
-squittle
-whitewing
-fleur
-floonid
-greenleaf
-watertokk
-plasmella
-slig
-plasmamor
-plasmified
-marrowmunda
-borne
-chuttle
-skirkin
-smelg
-shardfin
-golsac
-spit squittle
-scradlug
-mnemonodite
-salornia
-pirates island
-murlit
-fishing
-lure
-net
-fort
-isles
-clam
-clambite
-cove
-sharpshoal
-reef
-sharp shoal
-the pillars
-reeler's
-raft
-hatching rock
-hatch rock
-forgotten sea
-sea of sorrow wish
-depths
-underseas
-reelers
-reeler
-amarda
-sea of sorrow (wish)
-trextant
-textrant
-saltwater
-salt
-salt pouch
-salt pillo
-salt bomb
-salt bag
-line caster
-salt pillow
-scourer
-cannoneer
-hookswain
-rigfly
-breacher
-bosun
-laomu
-jellyfish
-salt spore
-loadstone
-flinn
-flinnskipper
-flinnskippers
-cannon
-cannons
-pinchclaw
-pinch claw
-bluebloods
-fish
-reelbug
-reelbugs
-realbug
-realbugs
-grendis
-blue bloods
-life blood
-reel bug
-reel bugs
+zylotol
+bay
+sbf
+telescope
+island
+whale
+atla
+cindril
+murglin
+karn
+askar
+seared
+fih

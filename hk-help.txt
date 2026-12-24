@@ -3,6 +3,10 @@
 3rd ending
 4th ending
 5th ending
+6 masks
+7 masks
+8 masks
+9 masks
 a spell
 abbys
 abs rad
@@ -12,6 +16,7 @@ abyssal
 acid
 all binding
 all bindings
+all binds
 aluba
 alubas
 ambloom
@@ -41,11 +46,13 @@ bardoon
 base ending
 basin
 beat the hollow knight
+beating the sun
 bee
 beehive
 bees
 belflies
 belfly
+binf
 birthplace
 black egg
 blacksmith
@@ -62,6 +69,7 @@ brumm
 buzzsaw
 buzzsaws
 bv
+c heart
 carefree melody
 carver hatcher
 cast
@@ -74,6 +82,7 @@ channeled
 channelled nail
 charged lumaflies
 charged lumafly
+cheart
 city
 claw
 clawless
@@ -98,6 +107,7 @@ colosseum
 colosseums
 compass
 cornifer
+cornifier
 corpse creeper
 cot
 cowardly husk
@@ -118,10 +128,12 @@ cycloneslash
 d dark
 d-dark
 dash
+dashed
 dashes
 dashing
 dashmaster
 dashslash
+dcrest
 dd
 ddark
 ddive
@@ -136,6 +148,7 @@ delicate flowers
 den
 descending dark
 desolate
+devine
 devout
 devouts
 dirt mouth
@@ -179,14 +192,18 @@ dreamers
 dreamgate
 dreamgates
 dreamnail
+dreamnailing
 dreamshield
 dreamwielder
+dreamworld
 dryya
 dung
 duranda
 durandas
 durandoo
 durandoos
+dwielder
+easiest ending
 elder bug
 elder hu
 elderbug
@@ -238,17 +255,21 @@ folly
 fool eater
 fotf
 fought the sun
+fountain
 fourth ending
 fq
 fragile
+fragiles
 fungal
 fungel
+fungi
 fungified husk
 fungified husks
 fungling
 funglings
 fungoon
 fungoons
+fungus
 furious vengeflies
 fury
 galien
@@ -267,6 +288,7 @@ god home
 god seeker
 god tuner
 godhome
+godmaster
 godseeker
 godtuner
 good ending
@@ -306,6 +328,7 @@ gw
 hall of god
 hall of gods
 hallownest crown
+hardest ending
 heavy blow
 heavy fool
 heavy fools
@@ -317,6 +340,7 @@ herald
 hermit
 herra
 herrah
+hidden dreams
 hidden station
 hive
 hiveblood
@@ -362,6 +386,7 @@ iselda
 isma
 isma's
 ismas
+jellyfish
 jiji
 jinn
 joni
@@ -382,6 +407,7 @@ king's station
 kingdom edge
 kingdom's edge
 kingdoms edge
+kingpass
 kings brand
 kings pass
 kings station
@@ -404,6 +430,7 @@ lemm
 lifeblood
 lifeseed
 lifeseeds
+lighthouse
 lightseed
 lightseeds
 little fool
@@ -438,6 +465,7 @@ massive moss
 mato
 mawlek
 mawlurk
+max masks
 max nail
 mender bug
 menderbug
@@ -491,6 +519,7 @@ nailsage
 nailsmith
 nart
 narts
+nighmare king
 nightmare king
 nkg
 no eyes
@@ -501,6 +530,7 @@ nosket
 notch
 notches
 nymm
+o&m
 obble
 obbles
 oblobble
@@ -651,6 +681,7 @@ shrumal warriors
 shrumeling
 shrumelings
 simple key
+simple keys
 sister of battle
 sister's of battle
 sisters of battle
@@ -659,6 +690,7 @@ slobbering husks
 sly
 smith
 soul eater
+soul fragment
 soul master
 soul sanctuary
 soul snatcher
@@ -692,6 +724,7 @@ stagways
 stalwart
 steady
 steal soul
+steel heart
 steel soul
 steelsoul
 stone sanctuary
@@ -723,15 +756,19 @@ tiso
 tl
 tmg
 tof
+totf
 tower of love
 trail 1
 traitor
+traitors child
+traitors daughter
 tram
 trams
 tramway
 trial 2
 trial 3
 trial of fool
+trial of fools
 trial of the conqueror
 trial of the fool
 trial of the warrior
@@ -741,6 +778,9 @@ true ending
 tuk
 twister
 tyrant
+unb greed
+unb heart
+unb strength
 unbreakable
 unbreakables
 unbstrength
@@ -755,6 +795,7 @@ upgrade your nail
 upgraded my nail
 upgraded nail
 upgrading nail
+upgrading your nail
 uumuu
 vengefly
 vengeful
@@ -792,6 +833,7 @@ weavers
 weaversong
 what nail
 which ending
+white def
 white defender
 white frag
 white fragment
@@ -819,48 +861,5 @@ zemer
 zmer
 zote
 zotes
-all binds
-godmaster
-hidden dreams
-white def
-dreamworld
-beating the sun
-cheart
-c heart
-upgrading your nail
-1.0
-2.0
-3.0
-trial of fools
-fragiles
-6 masks
-7 masks
-8 masks
-9 masks
-unb strength
-unb heart
-unb greed
-dashed
-jellyfish
-fungi
-fungus
-binf
-nighmare king
-soul fragment
-hardest ending
-easiest ending
-traitors child
-traitors daughter
-totf
-cornifier
-dwielder
-lighthouse
-fountain
-dcrest
-simple keys
-dreamnailing
-steel heart
-o&m
-max masks
-devine
-kingpass
+shadecloak
+gruzz
